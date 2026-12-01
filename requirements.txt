@@ -1,0 +1,17 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+openpyxl>=3.1
+matplotlib>=3.8
+pillow>=10.0
+ImageHash>=4.3
+xgboost>=2.0
+catboost>=1.2
+pytorch-tabnet>=4.1
+jax>=0.4.30
+optax>=0.2
+torch>=2.2
+timm>=1.0
+grad-cam>=1.5
+statsmodels>=0.14

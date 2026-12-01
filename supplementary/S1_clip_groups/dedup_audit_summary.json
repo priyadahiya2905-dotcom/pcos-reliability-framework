@@ -1,0 +1,43 @@
+{
+ "images": 4668,
+ "train": 3200,
+ "test": 1468,
+ "exact_unique": 4569,
+ "near_dup_pairs": 26037,
+ "groups": 1175,
+ "groups_size1": 775,
+ "largest_group": 516,
+ "images_in_dup_groups": 3893,
+ "test_images_with_train_duplicate": 1084,
+ "groups_with_conflicting_pco_label": 102,
+ "groups_with_conflicting_abnormal_label": 99,
+ "pco_visible": 911,
+ "abnormal": 3349,
+ "pco_by_abnormal": {
+  "0": {
+   "0.0": 1317,
+   "1.0": 2440
+  },
+  "1": {
+   "0.0": 2,
+   "1.0": 909
+  }
+ },
+ "group_size_hist": {
+  "1": 775,
+  "2": 262,
+  "3": 23,
+  "4": 43,
+  "5": 9,
+  "6": 15,
+  "7": 1,
+  "8": 7,
+  "9": 3,
+  "10": 3,
+  "11": 1,
+  "12": 4,
+  "13": 1,
+  "14": 5,
+  "15": 2
+ }
+}
