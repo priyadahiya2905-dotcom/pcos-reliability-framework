@@ -130,7 +130,7 @@ Repeat the label-specific commands with `abnormal`. Results are written to `outp
 
 ## 6. Citation
 
-If you use this code, please cite the paper (citation to be added on publication).
+If you use this code, please cite the paper using Priya Dahiya,Suman Sangwan
 
 ## Licence
 
